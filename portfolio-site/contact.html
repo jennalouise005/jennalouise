@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | Jenna Louise</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="layout" style="grid-template-areas:'header''hero''footer'; grid-template-columns:1fr;">
+      <header class="site-header">
+        <div class="header-inner">
+          <div class="brand">
+            <div class="brand-name">Jenna Louise</div>
+            <div class="brand-tag">Graphic Designer</div>
+          </div>
+          <nav class="site-nav" aria-label="Primary navigation">
+            <a class="nav-link" href="index.html">Home</a><span class="nav-sep">|</span>
+            <a class="nav-link" href="resume.html">Resume</a><span class="nav-sep">|</span>
+            <a class="nav-link" href="portfolio.html">Portfolio</a><span class="nav-sep">|</span>
+            <a class="nav-link is-active" href="contact.html">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="contact-main" id="main">
+  <section class="contact-wrap" aria-label="Contact form">
+    <h1 class="contact-title">Contact</h1>
+    <p class="contact-sub"><strong>Let’s work together!</strong> Send a message and I’ll get back to you.</p>
+
+    <!-- OPTION A (Formspree) -->
+    <!-- Replace YOUR_FORM_ID with your Formspree ID -->
+    <form class="contact-form" action="https://formspree.io/f/meeqnvvb" method="POST">
+      <div class="field-row">
+        <label class="field">
+          <span class="field-label">Name</span>
+          <input class="field-input" type="text" name="name" autocomplete="name" required>
+        </label>
+
+        <label class="field">
+          <span class="field-label">Email</span>
+          <input class="field-input" type="email" name="email" autocomplete="email" required>
+        </label>
+      </div>
+
+      <label class="field">
+        <span class="field-label">Subject</span>
+        <input class="field-input" type="text" name="subject" required>
+      </label>
+
+      <label class="field">
+        <span class="field-label">Message</span>
+        <textarea class="field-input field-textarea" name="message" rows="7" required></textarea>
+      </label>
+
+      <!-- helps reduce spam -->
+      <input type="text" name="_gotcha" style="display:none">
+
+      <button class="contact-submit" type="submit">Send Message</button>
+
+      <p class="contact-note">
+        Prefer email? <a class="contact-link" href="mailto:youremail@example.com">jennalouise005@gmail.com</a>
+      </p>
+    </form>
+
+    <!-- OPTION B (Mailto) — if you don’t want Formspree -->
+    <!--
+    <form class="contact-form"
+          action="mailto:youremail@example.com"
+          method="POST"
+          enctype="text/plain">
+      ...same fields...
+      <button class="contact-submit" type="submit">Send Message</button>
+    </form>
+    -->
+  </section>
+</main>
+
+
+      <footer class="site-footer">
+        <div class="footer-bar">© Jenna Louise <span id="year"></span> All Rights Reserved</div>
+      </footer>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

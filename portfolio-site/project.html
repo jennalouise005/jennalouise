@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project Title — Jenna Stevens</title>
+  <meta name="description" content="Project details." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="img/logo.png" alt="Jenna Stevens logo" />
+        <span class="brand-text">
+          <span class="brand-name">Jenna Stevens</span>
+          <span class="brand-tag">Graphic Designer</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false">
+        <span class="sr-only">Open menu</span>
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link is-active" href="work.html">Work</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container narrow">
+      <a class="back-link" href="work.html">← Back to Work</a>
+
+      <h1 class="h1">Project Title</h1>
+      <p class="lead muted">Short one-liner about what this project is.</p>
+
+      <div class="project-meta">
+        <div><span class="meta-label">Role</span> Designer</div>
+        <div><span class="meta-label">Tools</span> Photoshop, Illustrator</div>
+        <div><span class="meta-label">Category</span> Branding</div>
+      </div>
+
+      <img class="project-hero" src="img/project-01.jpg" alt="Project hero image" loading="lazy">
+
+      <div class="content-block">
+        <h2 class="h2">Overview</h2>
+        <p>
+          Write a short paragraph about the goal, audience, and outcome. Keep it skimmable.
+        </p>
+      </div>
+
+      <div class="content-block">
+        <h2 class="h2">Process</h2>
+        <ul class="bullets">
+          <li>Exploration sketches / concepts</li>
+          <li>Chosen direction + refinements</li>
+          <li>Final deliverables</li>
+        </ul>
+      </div>
+
+      <div class="grid project-gallery">
+        <img src="img/project-02.jpg" alt="Project image 2" loading="lazy">
+        <img src="img/project-03.jpg" alt="Project image 3" loading="lazy">
+        <img src="img/project-04.jpg" alt="Project image 4" loading="lazy">
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="muted">© <span id="year"></span> Jenna Stevens.</p>
+      <div class="footer-links">
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

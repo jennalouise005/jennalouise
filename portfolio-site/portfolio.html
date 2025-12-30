@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Work — Jenna Stevens</title>
+  <meta name="description" content="Portfolio work by Jenna Stevens." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="img/logo.png" alt="Jenna Stevens logo" />
+        <span class="brand-text">
+          <span class="brand-name">Jenna Stevens</span>
+          <span class="brand-tag">Graphic Designer</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false">
+        <span class="sr-only">Open menu</span>
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link is-active" href="work.html">Work</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container section-head">
+      <h1 class="h1">Work</h1>
+      <p class="lead muted">Filter by type, then click a project to view details.</p>
+
+      <div class="filter-row" role="group" aria-label="Project filters">
+        <button class="chip is-active" data-filter="all">All</button>
+        <button class="chip" data-filter="branding">Branding</button>
+        <button class="chip" data-filter="print">Print</button>
+        <button class="chip" data-filter="social">Social</button>
+        <button class="chip" data-filter="web">Web</button>
+      </div>
+    </div>
+
+    <div class="container grid cards" id="workGrid">
+      <!-- Add as many as you want; change data-tags -->
+      <article class="card" data-tags="branding web">
+        <a class="card-link" href="project.html">
+          <img class="card-img" src="img/project-01.jpg" alt="Brand identity preview" loading="lazy">
+          <div class="card-body">
+            <h3 class="h3">Brand Identity</h3>
+            <p class="muted">Logo system + guidelines.</p>
+            <span class="pill">Branding</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="card" data-tags="print">
+        <a class="card-link" href="project.html">
+          <img class="card-img" src="img/project-02.jpg" alt="Poster design preview" loading="lazy">
+          <div class="card-body">
+            <h3 class="h3">Poster Series</h3>
+            <p class="muted">Type-driven layouts.</p>
+            <span class="pill">Print</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="card" data-tags="social">
+        <a class="card-link" href="project.html">
+          <img class="card-img" src="img/project-03.jpg" alt="Social campaign preview" loading="lazy">
+          <div class="card-body">
+            <h3 class="h3">Social Campaign</h3>
+            <p class="muted">Cohesive post set.</p>
+            <span class="pill">Social</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="card" data-tags="web">
+        <a class="card-link" href="project.html">
+          <img class="card-img" src="img/project-04.jpg" alt="Web graphics preview" loading="lazy">
+          <div class="card-body">
+            <h3 class="h3">Web Graphics</h3>
+            <p class="muted">Hero + banners.</p>
+            <span class="pill">Web</span>
+          </div>
+        </a>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="muted">© <span id="year"></span> Jenna Stevens.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
